@@ -1,4 +1,4 @@
-## # Pranitha Parasagani
+##  Pranitha Parasagani
 
 ### MS Data Science | Data Analytics | Software Development
 
