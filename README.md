@@ -57,10 +57,13 @@ Technologies: Python, Streamlit, Plotly, Machine Learning
 - Artificial Intelligence
 
 ### Connect
+Mail: pranithaparasagani31@gmail.com
 
 LinkedIn: https://www.linkedin.com/in/pranitha-parasagani-bb0051229/
 
 GitHub: https://github.com/Pranitha3110
+
+Handshake: https://app.joinhandshake.com/profiles/ht5xxw
 
 <!--
 **Pranitha3110/Pranitha3110** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
